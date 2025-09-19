@@ -1,0 +1,7 @@
+.dart_tool/
+.idea/
+.vscode/
+build/
+fluttertext.iml
+.packages
+pubspec.lock
